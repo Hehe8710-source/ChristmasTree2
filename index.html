@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tree</title>
+  <style>
+    body{
+      margin:0;
+      min-height:100vh;
+      display:grid;
+      place-items:center;
+      background:#e6e6e6; /* ✅ 浅灰底 */
+      color:#1a1a1a;      /* ✅ 控制字体颜色 */
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+    }
+    pre{
+      margin:0;
+      padding:24px 28px;
+      font-size:24px;
+      line-height:1.15;
+      border:1px solid rgba(0,0,0,.18);   /* ✅ 深色边框更适配浅底 */
+      border-radius:16px;
+      background:rgba(255,255,255,.7);    /* ✅ 白色半透明卡片 */
+      white-space:pre;
+    }
+  </style>
+</head>
+<body>
+  <pre id="tree"></pre>
+
+  <script>
+    const lines = [
+      "             ★",
+      "            /  \\",
+      "           / \\/ \\",
+      "          /_\\/\\/_\\",
+      "         /_ ^^ _/_\\",
+      "        /_\\/_\\/_\\/_\\",
+      "       /\\/_\\/_\\/_\\/_\\",
+      "          |||||||",
+      "          |||||||",
+      "      To Cecilia Qin~",
+      
+    ];
+    document.getElementById("tree").textContent = lines.join("\n");
+  </script>
+</body>
+</html>
